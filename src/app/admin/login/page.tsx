@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { BrandMark } from "@/components/brand/brand-mark";
 import { AdminSignInForm } from "@/components/admin/auth-forms";
 import { getSafeAdminPath } from "@/lib/auth/policy";
 
@@ -50,6 +51,7 @@ export default function AdminLoginPage(props: LoginPageProps) {
     <main className="auth-page" id="main-content">
       <div className="auth-panel">
         <Link aria-label="Rhema Real Estates home" className="auth-brand" href="/">
+          <BrandMark className="auth-brand-logo" />
           <span>Rhema</span>
           <span>Real Estates</span>
         </Link>

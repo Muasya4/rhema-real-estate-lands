@@ -83,15 +83,11 @@
   text-decoration: none;
 }
 
-.brandMark {
-  display: grid;
-  width: 2.25rem;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid var(--goldMuted);
-  color: var(--gold);
-  font-family: var(--font-editorial), Georgia, serif;
-  font-size: 1.25rem;
+.brandLogo {
+  display: block;
+  width: 3.75rem;
+  height: auto;
+  flex: 0 0 auto;
 }
 
 .brandText {

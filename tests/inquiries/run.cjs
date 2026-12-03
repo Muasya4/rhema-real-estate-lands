@@ -52,3 +52,4 @@ require("../site-content/admin-actions.test.cjs");
 require("../seo/site-url.test.cjs");
 require("../seo/json-ld.test.cjs");
 require("../seo/sitemap.test.cjs");
+require("../seo/google-tag-manager.test.cjs");

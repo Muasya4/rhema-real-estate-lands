@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDownRight, ArrowUpRight, MapPin, Phone } from "lucide-react";
+import { BrandMark } from "@/components/brand/brand-mark";
 import styles from "./design-system-v2.module.css";
 
 export const metadata: Metadata = {
@@ -37,9 +38,7 @@ export default function DesignSystemV2Page() {
       <header className={styles.header}>
         <div className={styles.headerInner}>
           <Link className={styles.brand} href="/" aria-label="Rhema Real Estates home">
-            <span className={styles.brandMark} aria-hidden="true">
-              R
-            </span>
+            <BrandMark className={styles.brandLogo} />
             <span className={styles.brandText}>
               <span>Rhema</span>
               <small>Real Estates</small>
@@ -297,9 +296,7 @@ export default function DesignSystemV2Page() {
 
       <footer className={styles.footer}>
         <Link className={styles.brand} href="/" aria-label="Rhema Real Estates home">
-          <span className={styles.brandMark} aria-hidden="true">
-            R
-          </span>
+          <BrandMark className={styles.brandLogo} />
           <span className={styles.brandText}>
             <span>Rhema</span>
             <small>Real Estates</small>

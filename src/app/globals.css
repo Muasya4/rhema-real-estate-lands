@@ -137,10 +137,23 @@ a {
 }
 
 .brand-lockup {
-  display: grid;
+  display: inline-flex;
   flex: 0 0 auto;
-  gap: var(--space-1);
+  align-items: center;
+  gap: var(--space-3);
   text-decoration: none;
+}
+
+.brand-lockup-copy {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.showcase-brand-mark {
+  display: block;
+  width: 3.75rem;
+  height: auto;
+  flex: 0 0 auto;
 }
 
 .brand-name {
@@ -2163,16 +2176,12 @@ a {
   text-decoration: none;
 }
 
-.site-brand-mark {
-  display: grid;
-  width: 2.5rem;
-  aspect-ratio: 1;
+.site-brand-logo {
+  display: block;
+  width: 3.75rem;
+  height: auto;
   flex: 0 0 auto;
-  place-items: center;
-  border: 1px solid var(--color-accent);
-  color: var(--color-accent);
-  font-family: var(--font-editorial);
-  font-size: var(--text-xl);
+  object-fit: contain;
 }
 
 .site-brand-copy {
@@ -2563,6 +2572,13 @@ a {
   gap: var(--space-1);
   margin-bottom: clamp(var(--space-8), 8vw, var(--space-12));
   text-decoration: none;
+}
+
+.auth-brand-logo {
+  display: block;
+  width: 4rem;
+  height: auto;
+  margin-bottom: var(--space-2);
 }
 
 .auth-brand span:first-child {
@@ -3391,10 +3407,8 @@ a {
   min-height: 3rem;
 }
 
-.site-brand-mark {
-  width: 2.75rem;
-  border-color: var(--color-accent-muted);
-  background: var(--color-surface);
+.site-brand-logo {
+  width: 3.75rem;
 }
 
 .site-footer {

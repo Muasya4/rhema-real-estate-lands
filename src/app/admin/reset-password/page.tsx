@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BrandMark } from "@/components/brand/brand-mark";
 import { AdminPasswordResetForm } from "@/components/admin/auth-forms";
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export default function AdminResetPasswordPage() {
     <main className="auth-page" id="main-content">
       <div className="auth-panel">
         <Link aria-label="Rhema Real Estates home" className="auth-brand" href="/">
+          <BrandMark className="auth-brand-logo" />
           <span>Rhema</span>
           <span>Real Estates</span>
         </Link>

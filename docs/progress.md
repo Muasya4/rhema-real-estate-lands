@@ -533,3 +533,34 @@ Validation:
 - A default production build could not unlink `.next/server/app/(public)` while the existing development server was running. A production build using an isolated output directory completed successfully. No persistent build-directory configuration was added.
 - Responsive browser screenshot and interaction review of the adopted design at 375px, 768px, and 1440px remain pending. The integrated browser connection previously timed out.
 - The first production build attempt failed because `SITE_URL` was unset. Re-running with the documented canonical origin succeeded.
+
+## Google Tag Manager
+
+Installed the provided `GTM-5895W2XF` container on public routes only, configured through `NEXT_PUBLIC_GTM_ID`. The GTM script and no-JavaScript iframe fallback are absent when the setting is empty; malformed container IDs fail explicitly. A browser check confirmed the existing GTM container sends GA4 page views for the homepage and client-side navigation to Regions; Google Analytics returned HTTP 204.
+
+Validation completed:
+
+- `npm test`: 150 tests passed, including valid, missing, and malformed container ID cases.
+- `npx tsc --noEmit`
+- Targeted ESLint on changed source and test files.
+- `npm run build` with `SITE_URL=https://rhema.test` and `NEXT_PUBLIC_GTM_ID=GTM-5895W2XF`. The first attempt without `SITE_URL` failed during prerendering as expected; the test-origin build passed.
+- Browser verification confirmed the public homepage loaded the GTM bootstrap, external GTM script, and no-JavaScript fallback. The admin sign-in route loaded neither the script nor iframe. GA4 page views for `/` and client navigation to `/regions` returned HTTP 204.
+
+Pending:
+
+- Set `NEXT_PUBLIC_GTM_ID=GTM-5895W2XF` in the production deployment environment before deploying, then verify production collection.
+- No production environment settings were changed.
+
+## Brand logo rollout
+
+Replaced the existing logo marks in public header/footer, admin sign-in and password recovery, and both design-system examples with the supplied gold-on-black asset. Kept the Rhema name and descriptor beside the symbol. Added 32px favicon, 64px app icon, and 180px Apple touch icon variants fitted without stretching.
+
+Validation completed:
+
+- The public header was reviewed at 375px, 768px, and 1440px with no horizontal overflow.
+- Browser checks confirmed the mark on admin sign-in, forgot-password, reset-password, `/design-system`, and `/design-system-v2`.
+- `/favicon.ico`, `/icon.png`, `/apple-icon.png`, and `/rhema-logo.png` returned HTTP 200 with the expected image content types.
+- `npm test`: 150 tests passed.
+- `npx tsc --noEmit`, `npm run lint`, and production build with `SITE_URL=https://rhema.test` passed.
+
+No hosted data or production configuration changed.

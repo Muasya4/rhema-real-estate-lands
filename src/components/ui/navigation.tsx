@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { BrandMark } from "@/components/brand/brand-mark";
 
 const navigationLinks = [
   { href: "#tokens", label: "Tokens" },
@@ -12,8 +13,11 @@ export function Navigation() {
     <header className="showcase-header">
       <div className="showcase nav-layout">
         <Link className="brand-lockup" href="/design-system" aria-label="Rhema Real Estates">
-          <span className="brand-name">Rhema</span>
-          <span className="brand-description">Land Agency</span>
+          <BrandMark className="showcase-brand-mark" />
+          <span className="brand-lockup-copy">
+            <span className="brand-name">Rhema</span>
+            <span className="brand-description">Land Agency</span>
+          </span>
         </Link>
         <nav className="navigation-links" aria-label="Design system sections">
           {navigationLinks.map(({ href, label }) => (

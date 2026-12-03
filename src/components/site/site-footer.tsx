@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "@/components/brand/brand-mark";
 import type { SiteContent } from "@/lib/site-content/defaults";
 
 const footerRoutes = [
@@ -20,9 +21,7 @@ export function SiteFooter({ content }: { content: SiteContent }) {
     <footer className="site-footer">
       <div className="site-width site-footer-layout">
         <Link className="site-brand" href="/" aria-label={content["global.homeLinkLabel"]}>
-          <span className="site-brand-mark" aria-hidden="true">
-            R
-          </span>
+          <BrandMark className="site-brand-logo" />
           <span className="site-brand-copy">
             <span className="site-brand-name">{content["global.brandName"]}</span>
             <span className="site-brand-description">

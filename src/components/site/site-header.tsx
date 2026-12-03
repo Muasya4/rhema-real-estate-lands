@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { BrandMark } from "@/components/brand/brand-mark";
 import { MobileSiteNavigation } from "@/components/site/mobile-site-navigation";
 import type { SiteContent } from "@/lib/site-content/defaults";
 
@@ -30,9 +31,7 @@ export function SiteHeader({
     >
       <div className="site-width site-header-layout">
         <Link className="site-brand" href="/" aria-label={content["global.homeLinkLabel"]}>
-          <span className="site-brand-mark" aria-hidden="true">
-            R
-          </span>
+          <BrandMark className="site-brand-logo" />
           <span className="site-brand-copy">
             <span className="site-brand-name">{content["global.brandName"]}</span>
             <span className="site-brand-description">

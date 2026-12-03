@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { BrandMark } from "@/components/brand/brand-mark";
 import { AdminRecoveryRequestForm } from "@/components/admin/auth-forms";
 
 export const metadata: Metadata = {
@@ -32,6 +33,7 @@ export default function AdminForgotPasswordPage(props: RecoveryPageProps) {
     <main className="auth-page" id="main-content">
       <div className="auth-panel">
         <Link aria-label="Rhema Real Estates home" className="auth-brand" href="/">
+          <BrandMark className="auth-brand-logo" />
           <span>Rhema</span>
           <span>Real Estates</span>
         </Link>
