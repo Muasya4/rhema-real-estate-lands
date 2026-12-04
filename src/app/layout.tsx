@@ -19,6 +19,15 @@ export async function generateMetadata(): Promise<Metadata> {
       template: "%s | Rhema Real Estates",
     },
     description: content["site.metaDescription"],
+    icons: {
+      icon: [
+        { url: "/favicon.ico", type: "image/x-icon", sizes: "32x32" },
+        { url: "/icon.png", type: "image/png", sizes: "64x64" },
+      ],
+      apple: [
+        { url: "/apple-icon.png", type: "image/png", sizes: "180x180" },
+      ],
+    },
   };
 }
 

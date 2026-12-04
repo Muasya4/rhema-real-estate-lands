@@ -275,6 +275,7 @@ Known issues:
 
 - **Resolved production origin:** `SITE_URL` is set for `https://www.rhemarealestates.com`; the production canonical and sitemap URLs were verified on the live site.
 - **Pending browser review:** The browser automation connection timed out. Visual checks at 375px, 768px, and 1440px and rendered metadata checks on published property/article records remain pending. No live published records were present in the local sitemap smoke check.
+- Added `docs/google-search-console-sitemaps.md` with the verified sitemap and robots.txt URLs for Search Console submission. Live checks returned HTTP 200 for both endpoints; the sitemap returned XML and robots.txt linked to it. The current static sitemap paths do not include `/about`.
 
 
 ## Known issues
@@ -554,6 +555,8 @@ Pending:
 ## Brand logo rollout
 
 Replaced the existing logo marks in public header/footer, admin sign-in and password recovery, and both design-system examples with the supplied gold-on-black asset. Kept the Rhema name and descriptor beside the symbol. Added 32px favicon, 64px app icon, and 180px Apple touch icon variants fitted without stretching.
+
+Corrected the final browser identity by explicitly linking `/favicon.ico`, `/icon.png`, and `/apple-icon.png` from the root metadata and regenerating the square icon assets from the official Rhema logo. This prevents the Next.js or a stale browser icon from remaining the apparent site mark.
 
 Validation completed:
 
