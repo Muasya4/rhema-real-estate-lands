@@ -558,6 +558,8 @@ Replaced the existing logo marks in public header/footer, admin sign-in and pass
 
 Corrected the final browser identity by explicitly linking `/favicon.ico`, `/icon.png`, and `/apple-icon.png` from the root metadata and regenerating the square icon assets from the official Rhema logo. This prevents the Next.js or a stale browser icon from remaining the apparent site mark.
 
+Added cache-busted 48px browser, 192px PWA, and 512px PWA variants from the same official logo. Added `manifest.webmanifest` and the explicit manifest metadata link. Live homepage and icon endpoints return Rhema assets, while search/browser caches may still retain the earlier Next.js mark until the next favicon refresh.
+
 Validation completed:
 
 - The public header was reviewed at 375px, 768px, and 1440px with no horizontal overflow.
